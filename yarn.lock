@@ -3897,7 +3897,14 @@ morgan@^1.9.1:
     on-finished "~2.3.0"
     on-headers "~1.1.0"
 
-mouse-firework@0.1.1, mouse-firework@^0.1.1:
+mouse-firework@0.2.0:
+  version "0.2.0"
+  resolved "https://registry.yarnpkg.com/mouse-firework/-/mouse-firework-0.2.0.tgz#f2d313210c57de5c09d8fb99b067c1d6b2cbd36d"
+  integrity sha512-sU16G8gQQo6BxMAo1II/VIygmOGLBhBXKe7nKQyyxf9k+a7mNxtnomp3/wFIhYJIGF+s+hHo9D9iTPY2QCRMFA==
+  dependencies:
+    theme-shokax-anime "^0.0.8"
+
+mouse-firework@^0.1.1:
   version "0.1.1"
   resolved "https://registry.yarnpkg.com/mouse-firework/-/mouse-firework-0.1.1.tgz#f7b68ad85a02c958beb81edfd1eb542bee9f07fe"
   integrity sha512-6ShQiJKETtda4PGREc6QSzYdpk7QUbLmJ3yQ8QBFty5u15CRPbBwEsg9dO0B0+esHoVfqLx0mJYhRYEiOfIzCw==
