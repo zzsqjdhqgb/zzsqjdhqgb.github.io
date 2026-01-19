@@ -2716,10 +2716,10 @@ gzip-size@^6.0.0:
   dependencies:
     duplexer "^0.1.2"
 
-hana-img-viewer@1.2.3:
-  version "1.2.3"
-  resolved "https://registry.yarnpkg.com/hana-img-viewer/-/hana-img-viewer-1.2.3.tgz#4c486d0199ed6070c360b499165d6b4b60f4ac53"
-  integrity sha512-TqEaIZB5nnum72eGI6sMRjMkVDTAv5qvJ8G4oRjNmZN6/HPKmZ5ROBX0a93nP9Qsn7m0VAReJ1QvXidyiZ9f6A==
+hana-img-viewer@2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/hana-img-viewer/-/hana-img-viewer-2.0.0.tgz#257244ee8cf4df482c5a11d75827b120dddcd4be"
+  integrity sha512-e+LRhH8A5F0nGVRle2YqXJU54nA9lSpJ5fjinIbfsUIKuOcSBCh7ExwKkoC6qYUGH/xXN4eu5jNp9/tK86+b6A==
 
 hana-img-viewer@^1.2.3:
   version "1.2.9"
